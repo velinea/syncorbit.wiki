@@ -92,14 +92,14 @@
   </span><span><span class="hljs-comment">-- state machine</span></span><span>
   state TEXT </span><span><span class="hljs-keyword">DEFAULT</span></span><span> </span><span><span class="hljs-string">'ok'</span></span><span>
 );
-</span></span></code></div></div></pre>
-<h3 data-start="1837" data-end="1857"><code data-start="1841" data-end="1848">state</code> meanings</h3>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
+<html><head></head><body>
 state | meaning | UI
 -- | -- | --
 ok | normal analyzed movie | normal
 ignored | user-ignored | dimmed
 missing_subtitles | missing ref/target pair | dimmed + badge
+
+</body></html>
 
 </div></div>
 <blockquote data-start="2053" data-end="2124">
